@@ -36,14 +36,16 @@ LIVVkit is primarily controlled via options specified at the command line.  Runn
 |	Option	| Description |
 | ------------: | :-------------------------------------------------------------------------------------------------------------------------------- |
 |  -h, --help |	Show the help message |
-|  --verification=VER | Specifies the verification tests to run                       |
+|  --verification=VER | Specifies the verification tests to run                      |
 |  --performance=PERF | Specifies the performance tests to run                      |
 |  --comment=COMMENT |	Log a comment about this run									|
-|  -o OUTPUTDIR, --outputDir=OUTPUTDIR | Location to output the LIVVkit webpages.							|
+|  -o OUTPUTDIR, --outputDir=OUTPUTDIR | Location to output the LIVV webpages.							|
 |  -i INPUTDIR, --inputDir=INPUTDIR | Location of the input for running tests.						|
 |  -b BENCHDIR, --benchmarkDir=BENCHDIR | Location of the input for running tests.						|
-|  -m MACHINE, --machine=MACHINE | Load a preconfigured set of options for a specific machine.		|
-|  -s, --save |	Store the configuration being run with the given machine name.	|
+|  --load CONFIG | Load a preconfigured set of options for the given name.		|
+|  --save CONFIG |	Store the configuration being run with the given name.	|
+
+
   
 ### Reporting Bugs ###
 For feature requests, bug reporting, and any other issues use the [Issue Tracker](https://github.com/LIVVkit/LIVVkit/issues)
