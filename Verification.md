@@ -1,4 +1,4 @@
-The verification component of LIVV can be used alongside regression testing and code reviews to monitor how changes to the codebase affect the model output.  The verification tests are primarily run on small, well-tested problems.  
+The verification component of LIVVkit can be used alongside regression testing and code reviews to monitor how changes to the codebase affect the model output.  The verification tests are primarily run on small, well-tested problems.  
 
 ### Dome ###
 [[imgs/plots/dome.png|width=300px]]
@@ -8,14 +8,14 @@ The Dome tests represent a 3-D paraboloid dome of ice with a circular, 60 km dia
 ### ISMIP ###
 [[imgs/plots/ismip-a.png|width=300px]]
 
-The Ice Sheet Model Intercomparison Project for Higher-Order Models (ISMIP-HOM) prescribes a set of experiments meant to test the implementation of higher-order physics. More information can be found [here](http://homepages.ulb.ac.be/~fpattyn/ismip/).  The ISMIP tests simulate steady ice flow over a surface with periodic boundary conditions.  LIVV implements tests for three cases of the ISMIP experiments, *A*, *C*, and *F*.
+The Ice Sheet Model Intercomparison Project for Higher-Order Models (ISMIP-HOM) prescribes a set of experiments meant to test the implementation of higher-order physics. More information can be found [here](http://homepages.ulb.ac.be/~fpattyn/ismip/).  The ISMIP tests simulate steady ice flow over a surface with periodic boundary conditions.  LIVVkit implements tests for three cases of the ISMIP experiments, *A*, *C*, and *F*.
 
 *A* considers ice flow along an inclined plane over periodic basal roughness (sinusoidal ‘bumps’ with an amplitude of 500m and a no-slip basal boundary condition, and *C* is like *A* except that the inclined plane is parallel to the surface, so that ice thickness remains constant for the whole domain. Both tests are executed with periodic roughness of 80km and 20km wavelengths.
 
 ### Shelf ###
 [[imgs/plots/circular-shelf.png|width=300px]]
 
-Two shelf tests are performed within LIVV, a confined and a radially symmetric case. The confined shelf test is based on tests 3 and 4 of the idealized EISMINT shelf test cases. It simulates the flow within an idealized, 500 m thick ice shelf in a confined, rectangular embayment. Grounded ice is not explicitly modeled but included in the model setup as Dirichlet boundary conditions for velocity along the ice shelf edges. More detailed information on this test case can be found [here](http://homepages.vub.ac.be/~phuybrec/eismint/iceshelf.html).
+Two shelf tests are performed within LIVVkit, a confined and a radially symmetric case. The confined shelf test is based on tests 3 and 4 of the idealized EISMINT shelf test cases. It simulates the flow within an idealized, 500 m thick ice shelf in a confined, rectangular embayment. Grounded ice is not explicitly modeled but included in the model setup as Dirichlet boundary conditions for velocity along the ice shelf edges. More detailed information on this test case can be found [here](http://homepages.vub.ac.be/~phuybrec/eismint/iceshelf.html).
 
 The circular shelf test case is a variant on the confined shelf. It simulates the flow within a circular ice shelf with a uniform thickness of 1000 m, which is grounded at a single grid point at its center. This test case confirms a working “floating ice” boundary condition in 2D (i.e., in map plane view) and also confirms radial symmetry. 
 
