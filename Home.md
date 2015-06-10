@@ -2,15 +2,15 @@
 
 ### About LIVVkit ###
 LIVVkit (Land Ice Verification & Validation) is a python based V&V toolkit for computational ice sheet models.  It aims to provide the following capabilities:
-* [Code Verification](https://github.com/LIVVkitkit/LIVVkit/wiki/Code-Verification)
-* [Code Validation](https://github.com/LIVVkitkit/LIVVkit/wiki/Code-Validation)
-* [Performance Validation](https://github.com/LIVVkitkit/LIVVkit/wiki/Performance-Validation)
-* [Scientific Validation](https://github.com/LIVVkitkit/LIVVkit/wiki/Scientific-Validation)
+* [Code Verification](https://github.com/LIVVkit/LIVVkit/wiki/Code-Verification)
+* [Code Validation](https://github.com/LIVVkit/LIVVkit/wiki/Code-Validation)
+* [Performance Validation](https://github.com/LIVVkit/LIVVkit/wiki/Performance-Validation)
+* [Scientific Validation](https://github.com/LIVVkit/LIVVkit/wiki/Scientific-Validation)
 
-Within LIVVkit these capabilities are broken into three components, [Verification](https://github.com/LIVVkitkit/LIVVkit/wiki/Verification), [Performance](https://github.com/LIVVkitkit/LIVVkit/wiki/Performance), and [Validation](https://github.com/LIVVkitkit/LIVVkit/wiki/Validation).
+Within LIVVkit these capabilities are broken into three components, [Verification](https://github.com/LIVVkit/LIVVkit/wiki/Verification), [Performance](https://github.com/LIVVkit/LIVVkit/wiki/Performance), and [Validation](https://github.com/LIVVkit/LIVVkit/wiki/Validation).
 
 ### Before Using ###
-To download LIVVkit use the command `git clone https://github.com/LIVVkitkit/LIVVkit.git`.  To begin using LIVVkit right away you can try executing the command `python livv.py` from the LIVVkit directory.  
+To download LIVVkit use the command `git clone https://github.com/LIVVkit/LIVVkit.git`.  To begin using LIVVkit right away you can try executing the command `python livv.py` from the LIVVkit directory.  
 
 There are several dependencies that are necessary to have installed before you can use LIVVkit.  The Python dependencies can be automatically installed by LIVVkit's internal dependency management.  The list of required packages to use LIVVkit are:
 
@@ -46,4 +46,4 @@ LIVVkit is primarily controlled via options specified at the command line.  Runn
 |  -s, --save |	Store the configuration being run with the given machine name.	|
   
 ### Reporting Bugs ###
-For feature requests, bug reporting, and any other issues use the [Issue Tracker](https://github.com/LIVVkitkit/LIVVkit/issues)
+For feature requests, bug reporting, and any other issues use the [Issue Tracker](https://github.com/LIVVkit/LIVVkit/issues)
