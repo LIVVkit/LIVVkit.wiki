@@ -44,7 +44,6 @@ LIVVkit is primarily controlled via options specified at the command line.  Runn
 |  --load CONFIG | Load a preconfigured set of options for the given name.		|
 |  --save CONFIG |	Store the configuration being run with the given name.	|
 
-
   
 ### Reporting Bugs ###
 For feature requests, bug reporting, and any other issues use the [Issue Tracker](https://github.com/LIVVkit/LIVVkit/issues)
