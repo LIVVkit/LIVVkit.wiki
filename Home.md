@@ -30,18 +30,17 @@ Python Packages:
 For more information about installing dependencies check the links for each specific package.
 
 ### Usage ###
-LIVVkit is primarily controlled via options specified at the command line.  Running LIVVkit with the default options (via `python livv.py`) will automatically run the verification tests for all of the available test cases (see the verification page for more information).  To enable other functionality use the options specified below:
+LIVVkit is primarily controlled via options specified at the command line.  Running LIVVkit with the default options (via `python livv.py` or `./livv.py`) will automatically run the verification tests for all of the available test cases (see the verification page for more information).  To enable other functionality use the options specified below:
 
 
 |	Option	| Description |
 | ------------: | :-------------------------------------------------------------------------------------------------------------------------------- |
 |  -h, --help |	Show the help message |
-|  --verification=VER | Specifies the verification tests to run                      |
-|  --performance=PERF | Specifies the performance tests to run                      |
+|  --performance | Run the performance tests                       |
 |  --comment=COMMENT |	Log a comment about this run									|
-|  -o OUTPUTDIR, --outputDir=OUTPUTDIR | Location to output the LIVV webpages.							|
-|  -i INPUTDIR, --inputDir=INPUTDIR | Location of the input for running tests.						|
-|  -b BENCHDIR, --benchmarkDir=BENCHDIR | Location of the input for running tests.						|
+|  -o OUTPUTDIR, --out-dir=OUTPUTDIR | Location to output the LIVV webpages.							|
+|  -t TESTDIR, --test-dir=TESTDIR | Location of the test data for running analysis.						|
+|  -b BENCHDIR, --bench-dir=BENCHDIR | Location of the benchmark data for running analysis.						|
 |  --load CONFIG | Load a preconfigured set of options for the given name.		|
 |  --save CONFIG |	Store the configuration being run with the given name.	|
 
