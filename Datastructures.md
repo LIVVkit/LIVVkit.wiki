@@ -32,7 +32,30 @@ LIVV's data structures are grouped generally by their functionality.  Each set o
 
 
 ## Performance ##
-todo
+* plotDetails
+    * Keeps track of plot files and descriptions.
+    * {'Test Case' : [[filename, description],...]}
+
+* fileTestDetails
+    * A summary of the standard ouptut files parsed by a test object. 
+    * {'Test Case' :
+        ['Output Filename', {variable : value}]
+      }
+
+* modelConfigs / benchConfigs
+    * A summary of the test and benchmark configuration files parsed.
+    * {'Test Case' :
+        {'Config Filename : 
+            {'Section Name' : 
+                {variable : value}
+            }
+        }
+
+* modelTimingData / benchTimingData
+    * A summary of the timing files parsed.
+    * {'Test Case' : 
+        {'Processor Count' : [mean, max, min]}
+      }
 
 ## Utilities ##
 todo
