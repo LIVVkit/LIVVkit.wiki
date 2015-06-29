@@ -1,11 +1,42 @@
 ## Code Guidelines ##
 
 ### Conventions
-* Variables should be in camel case (so use camelCase instead of camel_case).
-* Large blocks of variable assignments should have the assignments aligned.
-* Split imports between standard library imports and LIVV internal imports.
-* Document the input and output of functions by using @param and @return in the docstring for that function.
-* Use four spaces as indentation as opposed to tabs
+A sample code snippet below highlights most of our coding conventions.  For conventions not covered in the snippet follow [PEP guidelines](https://www.python.org/dev/peps/).
+```python
+# LICENSE
+# HEADER
+"""
+Description of file
+"""
+import pymodule
+import pymodule2
+
+import livvmodule
+
+class ClassName(Object):
+    """
+    Class descriptions
+    """
+
+    def __init__(self):
+        """ Constructor """
+        self.var = "value"
+
+    @functionAnnotation
+    def foo(bar, baz):
+        """
+        A description of foo.
+
+        Args:
+            bar: What is this.
+            baz: What is this.
+        Returns:
+            a combo of bar and baz
+        """
+        # Some extra logic
+        return bar + baz
+
+```
 
 
 ### Tips 
