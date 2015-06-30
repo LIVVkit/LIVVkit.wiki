@@ -20,7 +20,11 @@ class ClassName(Object):
 
     def __init__(self):
         """ Constructor """
-        self.var = "value"
+        self.var          = "value"
+        self.auto         = "nalue"
+        self.bagger       = "salue"
+        self.autocrummify = "dalue"
+
 
     @functionAnnotation
     def foo(bar, baz):
