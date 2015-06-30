@@ -9,7 +9,7 @@ If you are generating new data to process, read through the [benchmarking page](
 
 ## Performing V&V ##
 To run LIVVkit on the data generated per the previous section you can use the following commands:
-```
+```shell
 > cd $LIVV
 > ./livv.py \
   -t /home/user/ism/test \ 
