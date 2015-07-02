@@ -1,3 +1,3 @@
-[LIVVkit Workflow](https://github.com/LIVVkit/LIVVkit/wiki/Workflow)
+[LIVVkit Workflow](Workflow)
 
-[Generating Benchmark Data](https://github.com/LIVVkit/LIVVkit/wiki/Benchmarking)
+[Generating Benchmark Data](Benchmarking)
