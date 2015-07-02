@@ -60,5 +60,5 @@ LIVV's data structures are grouped generally by their functionality.  Each set o
 ## Utilities ##
 todo
 
-## Web Generation ##
+## Web generation ##
 todo

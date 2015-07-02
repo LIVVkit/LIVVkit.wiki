@@ -5,15 +5,15 @@
 LIVVkit (Land Ice Verification & Validation) is a python based V&V toolkit for
 computational ice sheet models.  It aims to provide the following capabilities:
 
-* [Code Verification](https://github.com/LIVVkit/LIVVkit/wiki/Code-Verification)
-* [Code Validation](https://github.com/LIVVkit/LIVVkit/wiki/Code-Validation)
-* [Performance Validation](https://github.com/LIVVkit/LIVVkit/wiki/Performance-Validation)
-* [Scientific Validation](https://github.com/LIVVkit/LIVVkit/wiki/Scientific-Validation)
+* [Code verification](Code-verification)
+* [Code validation](Code-validation)
+* [Performance validation](Performance-validation)
+* [Scientific validation](Scientific-validation)
 
 Within LIVVkit these capabilities are broken into three components,
-[Verification](https://github.com/LIVVkit/LIVVkit/wiki/Verification),
-[Performance](https://github.com/LIVVkit/LIVVkit/wiki/Performance), and
-[Validation](https://github.com/LIVVkit/LIVVkit/wiki/Validation).
+[Verification](Verification),
+[Performance](Performance), and
+[Validation](Validation).
 
 Currently, LIVVkit is being developed and used in conjunction with the Community
 Ice Sheet Model ([CISM](http://oceans11.lanl.gov/cism/documentation.html)), but
@@ -71,7 +71,7 @@ The are three main use cases for LIVV:
  
  * [User](workflow-user) -- verification of an install against a set of benchmark data 
  * [Developer](workflow-developer) -- verification and validation of model changes over time
- * [Scientist](workflow-science) -- validation of model results against observational and model generated data
+ * [Scientist](workflow-scientist) -- validation of model results against observational and model generated data
 
 Visit the use-case pages for a detailed description of the workflow. These
 workflows will share many similarities, and if you are new to LIVVkit, you
@@ -86,7 +86,7 @@ For feature request, questions, bug reporting, or other issues, use the [Issue
 Tracker](https://github.com/LIVVkit/LIVVkit/issues).
 
 
-### Reporting Bugs ###
+### Reporting bugs ###
 
 Use the [Issue Tracker](https://github.com/LIVVkit/LIVVkit/issues).
 

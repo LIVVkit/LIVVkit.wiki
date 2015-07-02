@@ -4,6 +4,6 @@ This page contains links to information that should be useful to developers or c
 
 [Generating Benchmark Data](https://github.com/LIVVkit/LIVVkit/wiki/Benchmarking)
 
-[Code Guidelines](https://github.com/LIVVkit/LIVVkit/wiki/Code-Guidelines)
+[Code Guidelines](Code-guidelines)
 
 [Overview of Datastructures](https://github.com/LIVVkit/LIVVkit/wiki/Datastructures)   
