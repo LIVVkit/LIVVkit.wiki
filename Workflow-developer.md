@@ -23,7 +23,7 @@ generated (unlike the [user-workflow](Workflow-user)). However, for a comparison
 of `origin/develop` to `user/feature`, the benchmark data will already exist. In
 that case, the first step can be skipped. 
 
-We will fist present a safe workflow, which does not assume the
+We will first present a safe workflow, which does not assume the
 `build_and_test.py` structure (BATs) exists in either `$ID_BENCH` or
 `$ID_TEST` because BATs is a relatively new feature. After the presentation of
 the safe workflow, we will briefly present the quick workflow, where BATs
