@@ -5,12 +5,12 @@ verification](Code-verification) of model changes, and will provide you with
 [performance validation](Performance-validation) data of those changes.
 
 Typically, this workflow will be used to compare the current state of the model
-(`head` of the development branch `origin/develop`) with the changes proposed in a pull request
-(`head` of a feature banch `user/feature`). Here the `head` of `origin/develop` will be the benchmark
-commit, and the `head` of a `user/feature` will be the test commit. More
-generally, this is just a comparison across two commits, where the benchmark commit
-id is `$ID_BENCH` and the test commit id is `$ID_TEST`. We will use the commit
-ids below. 
+(`head` of the development branch `origin/develop`) with the changes proposed
+in a pull request (`head` of a feature banch `user/feature`). Here the `head`
+of `origin/develop` will be the benchmark commit, and the `head` of a
+`user/feature` will be the test commit. More generally, this is just a
+comparison across two commits, where the benchmark commit id is `$ID_BENCH` and
+the test commit id is `$ID_TEST`. We will use the commit ids below. 
 
 There are 3 steps to the development workflow:
 
