@@ -36,9 +36,9 @@ CISM, one will contain `$ID_BENCH`, the second will contain `$ID_TEST` and the
 third will contain BATs. Then, we checkout the needed commits. 
 
 ```sh
-git clone git@github.com:ACME-Climate/cism-piscees.git $BASE/cism-bench
-git clone git@github.com:ACME-Climate/cism-piscees.git $BASE/cism-test
-git clone git@github.com:ACME-Climate/cism-piscees.git $BASE/cism-bats
+git clone https://github.com/ACME-Climate/cism-piscees.git $BASE/cism-bench
+git clone https://github.com/ACME-Climate/cism-piscees.git $BASE/cism-test
+git clone https://github.com/ACME-Climate/cism-piscees.git $BASE/cism-bats
 
 cd $BASE/cism-bench
 git checkout -b bench $ID_BENCH
@@ -138,7 +138,7 @@ you don't already have the LIVVkit code, close a copy into your `$BASE`
 directory. 
 
 ```sh
-git clone git@github.com:ACME-Climate/LVV.git $BASE/livv
+git clone https://github.com/ACME-Climate/LVV.git $BASE/livv
 ```
 
 Now, run LIVVkit. 
