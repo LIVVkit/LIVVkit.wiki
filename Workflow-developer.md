@@ -31,22 +31,22 @@ exists in both `$ID_BENCH` and `$ID_TEST`.
 
 #### The safe workflow ####
 
-First, starting in a directory called `$HOME`, we will clone three versions of
+First, starting in a directory called `$BASE`, we will clone three versions of
 CISM, one will contain `$ID_BENCH`, the second will contain `$ID_TEST` and the
 third will contain BATs. Then, we checkout the needed commits. 
 
 ```sh
-git clone git@github.com:ACME-Climate/cism-piscees.git $HOME/cism-bench
-git clone git@github.com:ACME-Climate/cism-piscees.git $HOME/cism-test
-git clone git@github.com:ACME-Climate/cism-piscees.git $HOME/cism-bats
+git clone git@github.com:ACME-Climate/cism-piscees.git $BASE/cism-bench
+git clone git@github.com:ACME-Climate/cism-piscees.git $BASE/cism-test
+git clone git@github.com:ACME-Climate/cism-piscees.git $BASE/cism-bats
 
-cd $HOME/cism-bench
+cd $BASE/cism-bench
 git checkout -b bench $ID_BENCH
 
-cd $HOME/cism-test
+cd $BASE/cism-test
 git checkout -b test $ID_TEST
 
-cd $HOME/cism-bats
+cd $BASE/cism-bats
 git checkout jhkennedy/regressions
 
 ```
@@ -60,7 +60,7 @@ your platform (`PLATFORM`) with your compiler of choice (`COMPILER`). We will
 use `PLATFORM=titan` and `COMPILER=gnu` for this example.
 
 ```sh
-cd $HOME/cism-bench/builds/titan-gnu/
+cd $BASE/cism-bench/builds/titan-gnu/
 source titan-gnu-cmake
 make -j 8
 ```
@@ -68,7 +68,7 @@ make -j 8
 Repeat the above for the test version of CISM.
 
 ```sh
-cd $HOME/cism-test/builds/titan-gnu/
+cd $BASE/cism-test/builds/titan-gnu/
 source titan-gnu-cmake
 make -j 8
 ```
@@ -80,9 +80,9 @@ Now you can generate the data.
 Go to the BATs version of CISM, and generate the benchmark data. 
 
 ```sh
-cd $HOME/cism-bats/tests/regression
+cd $BASE/cism-bats/tests/regression
 ./build_and_test.py -p titan -c gnu --skip-build \
-    -b $HOME/cism-bench/builds/titan-gnu \          # the benchmark build directory
+    -b $BASE/cism-bench/builds/titan-gnu \          # the benchmark build directory
     -o reg_bench \                                  # the benchmark data drectory
     --timing --performance
 ```
@@ -98,9 +98,9 @@ cd reg_bench/titan-gnu/
 Now repeat the above procedure to generate the test data. 
 
 ```sh
-cd $HOME/cism-bats/tests/regression
+cd $BASE/cism-bats/tests/regression
 ./build_and_test.py -p titan -c gnu --skip-build \
-    -b $HOME/cism-test/builds/titan-gnu \           # the test build directory
+    -b $BASE/cism-test/builds/titan-gnu \           # the test build directory
     -o reg_test \                                   # the test data directory
     --timing --performance
 
@@ -116,10 +116,10 @@ After all the jobs are run, you may clean out the un-needed files from the
 timing directory by running the two `clean_timing.bash` scripts:
 
 ```sh
-cd $HOME/cism-bats/tests/regression/reg_bench/titan-gnu/
+cd $BASE/cism-bats/tests/regression/reg_bench/titan-gnu/
 ./clean_timing.bash
 
-cd $HOME/cism-bats/tests/regression/reg_test/titan-gnu/
+cd $BASE/cism-bats/tests/regression/reg_test/titan-gnu/
 ./clean_timing.bash
 ```
 
@@ -134,21 +134,21 @@ data will be generated and only code verification tests will be preformed.
 ##### 3. Use LIVVkit to analyze the data #####
 
 Now that the benchmark and test data has been generated, you can run LIVVkit. If
-you don't already have the LIVVkit code, close a copy into your `$HOME`
+you don't already have the LIVVkit code, close a copy into your `$BASE`
 directory. 
 
 ```sh
-git clone git@github.com:ACME-Climate/LVV.git $HOME/livv
+git clone git@github.com:ACME-Climate/LVV.git $BASE/livv
 ```
 
 Now, run LIVVkit. 
 
 ```sh
-cd $HOME/livv
+cd $BASE/livv
 git checkout develop
 ./livv.py -o www_${ID_BENCH}-${ID_TEST} \                      # output website
-    -b $HOME/cism-bats/tests/regression/reg_bench/titan-gnu/ \ # test data
-    -t $HOME/cism-bats/tests/regression/reg_test/titan-gnu/  \ # benchmark data
+    -b $BASE/cism-bats/tests/regression/reg_bench/titan-gnu/ \ # test data
+    -t $BASE/cism-bats/tests/regression/reg_test/titan-gnu/  \ # benchmark data
     -c "Comparison of $ID_BENCH with $ID_TEST"
     --performance
 ```
