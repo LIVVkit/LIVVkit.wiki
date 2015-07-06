@@ -81,6 +81,7 @@ Go to the BATs version of CISM, and generate the benchmark data.
 
 ```sh
 cd $BASE/cism-bats/tests/regression
+source setup_titan.bash
 ./build_and_test.py -p titan -c gnu --skip-build \
     -b $BASE/cism-bench/builds/titan-gnu \          # the benchmark build directory
     -o reg_bench \                                  # the benchmark data drectory
