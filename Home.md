@@ -29,9 +29,10 @@ git clone https://github.com/LIVVkit/LIVVkit.git
 ```
 
 To begin using LIVVkit right away, you can try executing the command `python
-livv.py` or `./livv.py` from the LIVVkit directory. Chances are, if you already
-have a working CISM install, LIVVkit will be able to automatically install the
-necessary dependencies. 
+livv.py` or `./livv.py` from the LIVVkit directory and LIVVkit will look for,
+and attempt to install any missing dependencies it can. If you already have a
+working CISM install you will likely have the required external dependencies,
+and LIVVkit will handle the python dependencies.
 
 The list of required packages to use LIVVkit are:
 
@@ -69,9 +70,9 @@ python livv.py -h
 
 The are three main use cases for LIVV:
  
- * [User](workflow-user) -- verification of an install against a set of benchmark data 
- * [Developer](workflow-developer) -- verification and validation of model changes over time
- * [Scientist](workflow-scientist) -- validation of model results against observational and model generated data
+ * [User](Workflow-user) -- verification of an install against a set of benchmark data 
+ * [Developer](Workflow-developer) -- verification and validation of model changes over time
+ * [Scientist](Workflow-scientist) -- validation of model results against observational and model generated data
 
 Visit the use-case pages for a detailed description of the workflow. These
 workflows will share many similarities, and if you are new to LIVVkit, you

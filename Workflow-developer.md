@@ -1,1 +1,182 @@
-todo.
+### Developers workflow ###
+
+Using this workflow will allow you to perform a software [code
+verification](Code-verification) of model changes, and will provide you with
+[performance validation](Performance-validation) data of those changes.
+
+Typically, this workflow will be used to compare the current state of the model
+(`head` of the development branch `origin/develop`) with the changes proposed in a pull request
+(`head` of a feature banch `user/feature`). Here the `head` of `origin/develop` will be the benchmark
+commit, and the `head` of a `user/feature` will be the test commit. More
+generally, this is just a comparison across two commits, where the benchmark commit
+id is `$ID_BENCH` and the test commit id is `$ID_TEST`. We will use the commit
+ids below. 
+
+There are 3 steps to the development workflow:
+
+1. Build the benchmark and test versions of CISM
+1. Generate the benchmark and test data
+3. Use LIVVkit to analyze the data
+
+For this workflow, we will not assume that the benchmark data has already been
+generated (unlike the [user-workflow](Workflow-user)). However, for a comparison
+of `origin/develop` to `user/feature`, the benchmark data will already exist. In
+that case, the first step can be skipped. 
+
+We will fist present a safe workflow, which does not assume the
+`build_and_test.py` structure (BATs) exists in either `$ID_BENCH` or
+`$ID_TEST` because BATs is a relatively new feature. After the presentation of
+the safe workflow, we will briefly present the quick workflow, where BATs
+exists in both `$ID_BENCH` and `$ID_TEST`.
+
+#### The safe workflow ####
+
+First, starting in a directory called `$HOME`, we will clone three versions of
+CISM, one will contain `$ID_BENCH`, the second will contain `$ID_TEST` and the
+third will contain BATs. Then, we checkout the needed commits. 
+
+```sh
+git clone git@github.com:ACME-Climate/cism-piscees.git $HOME/cism-bench
+git clone git@github.com:ACME-Climate/cism-piscees.git $HOME/cism-test
+git clone git@github.com:ACME-Climate/cism-piscees.git $HOME/cism-bats
+
+cd $HOME/cism-bench
+git checkout -b bench $ID_BENCH
+
+cd $HOME/cism-test
+git checkout -b test $ID_TEST
+
+cd $HOME/cism-bats
+git checkout jhkennedy/regressions
+
+```
+
+Now, we can start building CISM and generating our data. 
+
+##### 1. Build the benchmark version of CISM #####
+
+Go to the benchmark version of CISM, and build CISM as you normally would for
+your platform (`PLATFORM`) with your compiler of choice (`COMPILER`). We will
+use `PLATFORM=titan` and `COMPILER=gnu` for this example.
+
+```sh
+cd $HOME/cism-bench/builds/titan-gnu/
+source titan-gnu-cmake
+make -j 8
+```
+
+Repeat the above for the test version of CISM.
+
+```sh
+cd $HOME/cism-test/builds/titan-gnu/
+source titan-gnu-cmake
+make -j 8
+```
+
+Now you can generate the data.
+
+##### 2. Generating the benchmark and test data #####
+
+Go to the BATs version of CISM, and generate the benchmark data. 
+
+```sh
+cd $HOME/cism-bats/tests/regression
+./build_and_test.py -p titan -c gnu --skip-build \
+    -b $HOME/cism-bench/builds/titan-gnu \          # the benchmark build directory
+    -o reg_bench \                                  # the benchmark data drectory
+    --timing --performance
+```
+
+This will generate a `reg_bench` directory, which will contain a `bash` script
+to submit all the test runs. Submit the runs. 
+
+```sh
+cd reg_bench/titan-gnu/
+./submit_all_jobs.bash | tee submit_all_jobs.log
+```
+
+Now repeat the above procedure to generate the test data. 
+
+```sh
+cd $HOME/cism-bats/tests/regression
+./build_and_test.py -p titan -c gnu --skip-build \
+    -b $HOME/cism-test/builds/titan-gnu \           # the test build directory
+    -o reg_test \                                   # the test data directory
+    --timing --performance
+
+cd reg_test/titan-gnu/
+./submit_all_jobs.bash | tee submit_all_jobs.log
+```
+
+Now, after all of your jobs have finished (job numbers will be found in the two
+`submit_all_jobs.log` files), you will have a full set of benchmark and test
+data for LIVVkit. 
+
+After all the jobs are run, you may clean out the un-needed files from the
+timing directory by running the two `clean_timing.bash` scripts:
+
+```sh
+cd $HOME/cism-bats/tests/regression/reg_bench/titan-gnu/
+./clean_timing.bash
+
+cd $HOME/cism-bats/tests/regression/reg_test/titan-gnu/
+./clean_timing.bash
+```
+
+Note: If these steps are performed on a regular mac or linux personal computer,
+`./build_and_test.py` will immediately run the jobs instead of generating a job
+submission script and clean out the timing directory (if applicable). If
+`--performance` and `--timing` are both specified, a very large amount of tests
+will be run, and it will likely take a long time. Neither need to be run, but
+without at least the `--performance` option specified, no performance validation
+data will be generated and only code verification tests will be preformed. 
+
+##### 3. Use LIVVkit to analyze the data #####
+
+Now that the benchmark and test data has been generated, you can run LIVVkit. If
+you don't already have the LIVVkit code, close a copy into your `$HOME`
+directory. 
+
+```sh
+git clone git@github.com:ACME-Climate/LVV.git $HOME/livv
+```
+
+Now, run LIVVkit. 
+
+```sh
+cd $HOME/livv
+git checkout develop
+./livv.py -o www_${ID_BENCH}-${ID_TEST} \                      # output website
+    -b $HOME/cism-bats/tests/regression/reg_bench/titan-gnu/ \ # test data
+    -t $HOME/cism-bats/tests/regression/reg_test/titan-gnu/  \ # benchmark data
+    -c "Comparison of $ID_BENCH with $ID_TEST"
+    --performance
+```
+
+Now, you can look at the analysis in your preferred internet browser. 
+
+```sh
+firefox www_${ID_BENCH}-${ID_TEST}/index.html
+```
+
+That's all folks.
+
+This can be simplified if BATs exists within the benchmark, and test commit ids,
+as shown below.
+
+#### The quick workflow ####
+
+Todo.
+
+##### 1. Build the benchmark version of CISM #####
+
+Todo.
+
+##### 2. Generating the benchmark and test data #####
+
+Todo.
+
+##### 3. Use LIVVkit to analyze the data #####
+
+Todo.
+
