@@ -123,7 +123,7 @@ showq -u USER
 to see your current jobs, where `USER` is your user name on titan (or hopper at
 NERSC).  For more information on using a job submission queue, see the users
 guide for your platform ([titans users guide][titans users guide] and 
-[hoppers users guide][hoppers user guide]).
+[hoppers users guide][hoppers users guide]).
 
 
 After all the jobs are run, you may clean out the un-needed files from the
