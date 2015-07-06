@@ -5,9 +5,9 @@ Code verification is the process of:
 * Improving software reliability
 
 LIVVkit's approach to code verification is not an all encompassing regression
-system, but provides key components of the specifications above.  LIVVkit treats
-ice sheet models as black boxes, and is only concerned with input and output of
-models.  For robust code verification of ice sheet models tools for continuous
+system, but it provides key components of the specifications above.  For generality, 
+LIVVkit treats ice sheet models as black boxes, and is only concerned with input and 
+output of models.  For robust code verification of ice sheet models tools for continuous
 integration and static analysis can be used in conjunction with LIVVkit.
 
 To verify code correctness LIVVkit can help developers find issues where a
