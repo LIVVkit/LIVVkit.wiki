@@ -139,11 +139,12 @@ cd $BASE/cism-bats/tests/regression/reg_test/titan-gnu/
 
 Note: If these steps are performed on a regular mac or linux personal computer,
 `./build_and_test.py` will immediately run the jobs instead of generating a job
-submission script and clean out the timing directory (if applicable). If
-`--performance` and `--timing` are both specified, a very large amount of tests
-will be run, and it will likely take a long time. Neither need to be run, but
-without at least the `--performance` option specified, no performance validation
-data will be generated and only code verification tests will be performed. 
+submission script and will automatically clean out the timing directory once the
+timing runs have finished (if applicable). If `--performance` and `--timing` are
+both specified, a very large amount of tests will be run, and it will likely
+take a long time. Neither need to be run, but without at least the
+`--performance` option specified, no performance validation data will be
+generated and only code verification tests will be performed. 
 
 ##### 3. Use LIVVkit to analyze the data #####
 
