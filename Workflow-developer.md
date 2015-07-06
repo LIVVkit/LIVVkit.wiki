@@ -130,12 +130,12 @@ submission script and clean out the timing directory (if applicable). If
 `--performance` and `--timing` are both specified, a very large amount of tests
 will be run, and it will likely take a long time. Neither need to be run, but
 without at least the `--performance` option specified, no performance validation
-data will be generated and only code verification tests will be preformed. 
+data will be generated and only code verification tests will be performed. 
 
 ##### 3. Use LIVVkit to analyze the data #####
 
 Now that the benchmark and test data has been generated, you can run LIVVkit. If
-you don't already have the LIVVkit code, close a copy into your `$BASE`
+you don't already have the LIVVkit code, clone a copy into your `$BASE`
 directory. 
 
 ```sh
