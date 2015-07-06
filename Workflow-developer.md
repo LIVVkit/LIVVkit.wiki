@@ -96,7 +96,8 @@ cd reg_bench/titan-gnu/
 ./submit_all_jobs.bash | tee submit_all_jobs.log
 ```
 
-Now repeat the above procedure to generate the test data. 
+Now, you can repeat the above procedure, substituting `test` for `bench` to
+generate the test data, as shown below.
 
 ```sh
 cd $BASE/cism-bats/tests/regression
@@ -109,9 +110,21 @@ cd reg_test/titan-gnu/
 ./submit_all_jobs.bash | tee submit_all_jobs.log
 ```
 
-Now, after all of your jobs have finished (job numbers will be found in the two
+After all of your jobs have finished (job numbers will be found in the two
 `submit_all_jobs.log` files), you will have a full set of benchmark and test
-data for LIVVkit. 
+data for LIVVkit.
+
+To see if you still have active running jobs, you can use the command
+
+```sh
+showq -u USER
+```
+
+to see your current jobs, where `USER` is your user name on titan (or hopper at
+NERSC).  For more information on using a job submission queue, see the users
+guide for your platform ([titans users guide][titans users guide] and [hoppers users
+guide][hoppers user guide]).
+
 
 After all the jobs are run, you may clean out the un-needed files from the
 timing directory by running the two `clean_timing.bash` scripts:
@@ -181,3 +194,6 @@ Todo.
 
 Todo.
 
+
+[titans users guide]: https://www.olcf.ornl.gov/support/system-user-guides/titan-user-guide/  
+[hoppers users guide]: https://www.nersc.gov/users/computational-systems/hopper/
