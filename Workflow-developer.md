@@ -161,6 +161,7 @@ Now, run LIVVkit.
 ```sh
 cd $BASE/livv
 git checkout develop
+source setup_titan.bash
 ./livv.py -o www_${ID_BENCH}-${ID_TEST} \                      # output website
     -b $BASE/cism-bats/tests/regression/reg_bench/titan-gnu/ \ # test data
     -t $BASE/cism-bats/tests/regression/reg_test/titan-gnu/  \ # benchmark data
@@ -168,7 +169,11 @@ git checkout develop
     --performance
 ```
 
-Now, you can look at the analysis in your preferred internet browser. 
+The `setup_titan.bash` script represents the last known "good" combination of
+modules that works with LIVVkit. You may need to adjust as these type of
+platforms change frequently. (There is also a `setup_hopper.bash`). 
+
+Once LIVVkit completes, you can look at the analysis in your preferred internet browser. 
 
 ```sh
 firefox www_${ID_BENCH}-${ID_TEST}/index.html
