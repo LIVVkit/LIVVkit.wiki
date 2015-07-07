@@ -32,7 +32,8 @@ git clone https://github.com/ACME-Climate/LIVV.git
 ```
 
 Benchmark datasets can be found at <http://oceans11.lanl.gov/cism/livv/>. Here, you
-will find files named `reg_bench.PLATFORM.CISM-VERSION.tar.gz` that contain a benchmark dataset.
+will find files named `reg_bench.PLATFORM.CISM-VERSION.tar.gz` that contain
+benchmark datasets.
 You can use any of these benchmark datasets, but you should use the one
 that *best matches your version of CISM and the platform you are working on.*
 
@@ -45,15 +46,20 @@ dataset
 exists on your platform by looking in LIVVkit's configurations directory:
 
 ```sh
-ls LIVV/configurations/
+ls $BASE/LIVV/configurations/
 ```
 
-Which will display a list of platform-named configuration files. If a
-configuration file exists for your platform, the benchmark dataset exists, and that
+Which will display a list of `PLATFORM-COMPILER` configuration files. If a
+configuration file exists for your platform-compiler, the benchmark dataset exists and that
 file will contain its location. This file will be directly loaded into LIVVkit,
-and you need not open it to find the location. If a configuration file is missing for your
+and you need not open it to find the location. 
+
+If a configuration is missing for
+your compiler, you can use one of the alternate compiler files. If a configuration file is missing for your
 platform, you will have to download the dataset that best matches your platform
-from the location mentioned above. 
+from the location mentioned above. In both of these cases, you should not expect
+bit-for-bit results, but you can still use the cross platform/compiler
+comparison to get an idea of the relative level of errors. 
 
 Now, you can start building CISM and generating your test dataset. 
 
@@ -69,7 +75,7 @@ combinations.
 ```sh
 cd $BASE/cism-piscees/tests/regression/
 source setup_titan.bash
-./build_and_test.py -p titan -c gnu
+./build_and_test.py -p titan -c gnu -o $BASE/reg_test
 ```
 
 If you get the error message:
@@ -92,18 +98,19 @@ and then rerun BATs:
 cd $BASE/cism-piscees/builds/PLATFORM-COMPILER/
 source PLATFORM-COMPILER-cmake
 make -j 8
-
+  
 cd $BASE/cism-piscees/tests/regression/
 source setup_titan.bash
 ./build_and_test.py -p titan -c gnu --skip-build \
-    -b $BASE/cism-piscees/builds/PLATFORM-COMPILER/
+    -b $BASE/cism-piscees/builds/PLATFORM-COMPILER/ \
+    -o $BASE/reg_test
 ```
 
-Once BATs successfully runs, it will generate a `reg_test` directory, which will contain a `bash` script
+Once BATs successfully runs, it will generate a `$BASE/reg_test` directory, which will contain a `bash` script
 to submit all the test runs. Submit the runs. 
 
 ```sh
-cd reg_test/titan-gnu/
+cd $BASE/reg_test/titan-gnu/
 ./submit_all_jobs.bash | tee submit_all_jobs.log
 ```
 
@@ -136,7 +143,7 @@ Now that the benchmark and test data has been generated, you can run LIVVkit:
 ```sh
 cd $BASE/LIVV
 source setup_titan.bash
-./livv.py -t reg_test/titan-gnu --load configurations/titan 
+./livv.py -t $BASE/reg_test/titan-gnu --load configurations/titan 
 ```
 
 * If you downloaded the benchmark data:
@@ -144,7 +151,7 @@ source setup_titan.bash
 ```sh
 cd $BASE/LIVV
 source setup_titan.bash
-./livv.py -t reg_test/titan-gnu -b $BASE/reg_bench.PLATFORM.CISM-VERSION/
+./livv.py -t $BASE/reg_test/titan-gnu -b $BASE/reg_bench.PLATFORM.CISM-VERSION/
 ```
 
 The `setup_titan.bash` script represents the last known "good" combination of
