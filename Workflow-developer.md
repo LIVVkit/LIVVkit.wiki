@@ -153,7 +153,7 @@ you don't already have the LIVVkit code, clone a copy into your `$BASE`
 directory. 
 
 ```sh
-git clone https://github.com/ACME-Climate/LVV.git $BASE/livv
+git clone https://github.com/ACME-Climate/LIVV.git $BASE/livv
 ```
 
 Now, run LIVVkit. 
