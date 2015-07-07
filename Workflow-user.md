@@ -2,7 +2,6 @@
 
 Using this workflow will allow you to perform a software [code
 verification](Code-verification) of a model installation.
-
 Typically, this workflow will be used to build the latest model relsease, and
 then evaluate that build against a developer-provided set of benchmark data.  
 
@@ -32,7 +31,7 @@ git clone https://github.com/ACME-Climate/cism-piscees.git
 git clone https://github.com/ACME-Climate/LIVV.git
 ```
 
-Benchmark datasets can be found at <http://oceans11.lanl.gov/cism/LIVV/>. Here, you
+Benchmark datasets can be found at <http://oceans11.lanl.gov/cism/livv/>. Here, you
 will find files named `reg_bench.PLATFORM.CISM-VERSION.tar.gz` that contain a benchmark dataset.
 You can use any of these benchmark datasets, but you should use the one
 that *best matches your version of CISM and the platform you are working on.*
