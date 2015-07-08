@@ -1,8 +1,8 @@
 ### Developers workflow ###
 
 Using this workflow will allow you to perform a software [code
-verification](SVV-code-verification) of model changes, and will provide you
-with software [performance validation](SVV-performance-validation) data of
+verification](VV-code-verification) of model changes, and will provide you
+with software [performance validation](VV-performance-validation) data of
 those changes.
 
 Typically, this workflow will be used to compare the current state of a model

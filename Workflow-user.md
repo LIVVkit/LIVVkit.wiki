@@ -10,7 +10,7 @@ This workflow should be available soon.
 #### END WARNING ####
 
 Using this workflow will allow you to perform a software [code
-verification](SVV-code-verification) of a model installation.
+verification](VV-code-verification) of a model installation.
 Typically, this workflow will be used to build the latest model release, and
 then evaluate that build against a developer-provided set of benchmark data.  
 
