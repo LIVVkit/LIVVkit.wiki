@@ -1,3 +1,6 @@
 ### Scientistis workflow ###
 
-Coming soon! Verification capabilities will be introduced in the future. 
+#### Coming soon! #### 
+
+Using this workflow will allow you to perform a [Physical
+validation](MVV-physical-validation) of an ice sheet model. 

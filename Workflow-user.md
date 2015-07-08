@@ -1,8 +1,17 @@
 ### Users workflow ###
 
+#### WARNING: ####
+
+This workflow is underdevelopment! BATs (discussed below) has not been released
+into CISM yet, and no current benchmark datasets are available.
+
+This workflow should be available soon.
+
+#### END WARNING ####
+
 Using this workflow will allow you to perform a software [code
-verification](Code-verification) of a model installation.
-Typically, this workflow will be used to build the latest model relsease, and
+verification](SVV-code-verification) of a model installation.
+Typically, this workflow will be used to build the latest model release, and
 then evaluate that build against a developer-provided set of benchmark data.  
 
 There are 3 steps to the development workflow:
