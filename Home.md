@@ -33,9 +33,9 @@ Get a copy of LIVVkit by cloning this repo:
 git clone https://github.com/LIVVkit/LIVVkit.git
 ```
 
-LIVVkit is a [Python 2.7](https://www.python.org/) package. It depends on some
-external packages and some python packages. The required packages to use LIVVkit
-are:
+LIVVkit is a [Python 2.7](https://www.python.org/) package that has some python
+package dependencies and some external package dependencies. The required
+packages to use LIVVkit are:
 
 
 | Python Packages | External Packages |
