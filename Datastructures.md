@@ -1,4 +1,7 @@
-LIVV's data structures are grouped generally by their functionality.  Each set of functionality below has a listing of its own data structures that are used.  Dictionaries are denoted by {key_description : value_description}.  Arrays are denoted by [value1, value2, ..., valueN].  
+LIVV's data structures are grouped generally by their functionality.  Each set
+of functionality below has a listing of its own data structures that are used.
+Dictionaries are denoted by {key_description : value_description}.  Arrays are
+denoted by [value1, value2, ..., valueN].  
 
 ## Verification ##
 * bit_for_bit_details:
