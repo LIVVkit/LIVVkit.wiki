@@ -3,7 +3,7 @@
 [Wiki Home](https://github.com/LIVVkit/LIVVkit/wiki) <br>
 [Usage](Usage) <br>
 [LIVVkit example output](http://acme-climate.github.io/LIVVkit/) <br>
-[Current nightly regressions](http://blizzard.ornl.gov/) <br> <br>
+[Current nightly regressions](http://blizzard.ornl.gov/) <br>
 **[Contribute](Contribute)** <br>
 
 ### CISM ###
