@@ -1,8 +1,8 @@
 This page contains links to information that should be useful to developers or contributors.
 
-[LIVVkit Workflow](Workflow)
+[LIVVkit Usage](Usage)
 
-[Generating Benchmark Data](Benchmarking)
+[Contributing](Contributing)
 
 [Code Guidelines](Code-guidelines)
 
