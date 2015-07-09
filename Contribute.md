@@ -10,8 +10,8 @@ the [contact us](Contact-us) page.
 CISM users, if you'd like to add in an existing validation test, contribute a
 new one, or suggest future tests, we'd be happy to help. Validation tests can be
 developed either publicly or privately depending on your need. For any
-communication that can be made publicly, use the issue tracker, for private
-communication see the [contact us](Contact-us) page. 
+communication that can be made publicly, use the issue tracker; for private
+communication, see the [contact us](Contact-us) page. 
 
 Other ice sheet model (ISM) users, if you'd like to have your ISM supported,
 have a look at the [BATs](build-and-test) documentation for an idea of how to

@@ -33,32 +33,27 @@ Get a copy of LIVVkit by cloning this repo:
 git clone https://github.com/LIVVkit/LIVVkit.git
 ```
 
-To begin using LIVVkit right away, you can try executing the command `python
-livv.py` or `./livv.py` from the LIVVkit directory and LIVVkit will look for,
-and attempt to install any missing dependencies it can. If you already have a
-working CISM install you will likely have the required external dependencies,
-and LIVVkit will handle the python dependencies.
+LIVVkit is a [Python 2.7](https://www.python.org/) modle, which depends on some
+external packages and some python packages. The required packages to use LIVVkit
+are:
 
-The list of required packages to use LIVVkit are:
+ | External Packages | Python Packages |
+ | [NetCDF 4.3.0+](http://www.unidata.ucar.edu/software/netcdf/) | [python-numpy](https://pypi.python.org/pypi/numpy/1.9.2) |
+ | [NCO (NetCDF Operators) 4.4.0](http://nco.sourceforge.net/) | [python-netCDF4](https://pypi.python.org/pypi/netCDF4) |
+ | [HDF5 1.8.6](https://www.hdfgroup.org/HDF5/) | [python-matplotlib](https://pypi.python.org/pypi/matplotlib/1.4.3) |
+ | [NCL (NCAR Command Language + graphics library) 6.1.2](http://www.ncl.ucar.edu/) | [python-jinja2](https://pypi.python.org/pypi/Jinja2/2.7.3) |
 
-External Packages:
- * [NetCDF 4.3.0+](http://www.unidata.ucar.edu/software/netcdf/)
- * [NCO (NetCDF Operators) 4.4.0](http://nco.sourceforge.net/)
- * [HDF5 1.8.6](https://www.hdfgroup.org/HDF5/)
- * [NCL (NCAR Command Language + graphics library) 6.1.2](http://www.ncl.ucar.edu/)
-
-Python Packages:
- * [Python 2.7](https://www.python.org/)
- * [python-netCDF4](https://pypi.python.org/pypi/netCDF4)
- * [python-matplotlib](https://pypi.python.org/pypi/matplotlib/1.4.3)
- * [python-numpy](https://pypi.python.org/pypi/numpy/1.9.2)
- * [python-jinja2](https://pypi.python.org/pypi/Jinja2/2.7.3)
+If you have a working install of CISM, and you installed all the recommended
+packages, you'll likely have everything you need already besides NCL, which you
+must install manually. LIVVkit will automatically install any missing python
+packages in your  `$HOME/.local` directory. Only if you encounter problems do
+you need to install the python packages manually. 
 
 For more information about installing dependencies check the links for each
 specific package. You may also be able to refer to the installation instructions
 found in the CISM manual. 
 
-### Usage ###
+### [Usage](Usage) ###
 
 LIVVkit is primarily controlled via options specified at the command line.
 To see the full list of options, run:
@@ -75,21 +70,23 @@ python livv.py -h
 
 The are three main use cases for LIVV:
  
- * [User](Workflow-user) -- verification of an install against a set of benchmark data 
- * [Developer](Workflow-developer) -- verification and validation of model changes over time
- * [Scientist](Workflow-scientist) -- validation of model results against observational and model generated data
+* [User](Workflow-user) -- verification of an install against a set of
+benchmark data 
+* [Developer](Workflow-developer) -- verification and validation of model 
+changes over time 
+* [Scientist](Workflow-scientist) -- validation of model results against 
+observational and model generated data
 
-Visit the use-case pages for a detailed description of the workflow. These
-workflows will share many similarities, and if you are new to LIVVkit, you
-should start with the user use-case. 
+See the [usage](Usage) page for a discussion of LIVVkits options, advanced
+usage, and workflows. 
 
 ### Development ###
 
 LIVVkit is currently under active development. See our [development
-roadmap](roadmap). 
+roadmap](Development-roadmap). 
 
-For feature request, questions, bug reporting, or other issues, use the [Issue
-Tracker](https://github.com/LIVVkit/LIVVkit/issues).
+For feature request, questions, bug reporting, or other issues, use the 
+[Issue Tracker](https://github.com/LIVVkit/LIVVkit/issues).
 
 
 ### Reporting bugs ###
