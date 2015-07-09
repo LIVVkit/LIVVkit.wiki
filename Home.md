@@ -46,14 +46,13 @@ packages to use LIVVkit are:
 | [python-jinja2](https://pypi.python.org/pypi/Jinja2/2.7.3) | [NCL (NCAR Command Language + graphics library) 6.1.2](http://www.ncl.ucar.edu/) |
 
 
-If you have a working install of CISM, you'll likely have everything you need
-already besides NCL, which you must install manually. LIVVkit will automatically
-install any missing python packages in your  `$HOME/.local` directory. Only if
-you encounter problems do you need to install the python packages manually. 
+If you have a working install of CISM, you'll likely already have everything you need
+besides [NCL](http://www.ncl.ucar.edu/), which you must install manually. LIVVkit will automatically
+install any missing python packages in your  `$HOME/.local` directory.
 
-For more information about installing dependencies check the links for each
+For more information about installing any of these dependencies check the links for each
 specific package. You may also be able to refer to the installation instructions
-found in the CISM manual. 
+found in the [CISM](http://oceans11.lanl.gov/cism/documentation.html) manual. 
 
 ### [Usage](Usage) ###
 
