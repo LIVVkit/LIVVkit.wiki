@@ -17,7 +17,6 @@ Within LIVVkit, these capabilities are broken into four components:
 
 * [Numerics](LIVVkit-numerics)
 * [Validation](LIVVkit-validation)
-
 * [Verification](LIVVkit-verification)
 * [Performance](LIVVkit-performance)
 
