@@ -33,11 +33,12 @@ Get a copy of LIVVkit by cloning this repo:
 git clone https://github.com/LIVVkit/LIVVkit.git
 ```
 
-LIVVkit is a [Python 2.7](https://www.python.org/) modle, which depends on some
+LIVVkit is a [Python 2.7](https://www.python.org/) package. It depends on some
 external packages and some python packages. The required packages to use LIVVkit
 are:
 
  | External Packages | Python Packages |
+ | ----------------- | --------------- |
  | [NetCDF 4.3.0+](http://www.unidata.ucar.edu/software/netcdf/) | [python-numpy](https://pypi.python.org/pypi/numpy/1.9.2) |
  | [NCO (NetCDF Operators) 4.4.0](http://nco.sourceforge.net/) | [python-netCDF4](https://pypi.python.org/pypi/netCDF4) |
  | [HDF5 1.8.6](https://www.hdfgroup.org/HDF5/) | [python-matplotlib](https://pypi.python.org/pypi/matplotlib/1.4.3) |
