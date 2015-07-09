@@ -38,19 +38,18 @@ external packages and some python packages. The required packages to use LIVVkit
 are:
 
 
-| External Packages | Python Packages |
-| ----------------- | --------------- |
-| [NetCDF 4.3.0+](http://www.unidata.ucar.edu/software/netcdf/) | [python-numpy](https://pypi.python.org/pypi/numpy/1.9.2) |
-| [NCO (NetCDF Operators) 4.4.0](http://nco.sourceforge.net/) | [python-netCDF4](https://pypi.python.org/pypi/netCDF4) |
-| [HDF5 1.8.6](https://www.hdfgroup.org/HDF5/) | [python-matplotlib](https://pypi.python.org/pypi/matplotlib/1.4.3) |
-| [NCL (NCAR Command Language + graphics library) 6.1.2](http://www.ncl.ucar.edu/) | [python-jinja2](https://pypi.python.org/pypi/Jinja2/2.7.3) |
+| Python Packages | External Packages |
+| --------------- | ----------------- |
+| [python-numpy](https://pypi.python.org/pypi/numpy/1.9.2) | [NetCDF 4.3.0+](http://www.unidata.ucar.edu/software/netcdf/) |
+| [python-netCDF4](https://pypi.python.org/pypi/netCDF4) | [NCO (NetCDF Operators) 4.4.0](http://nco.sourceforge.net/) |
+| [python-matplotlib](https://pypi.python.org/pypi/matplotlib/1.4.3) | [HDF5 1.8.6](https://www.hdfgroup.org/HDF5/) |
+| [python-jinja2](https://pypi.python.org/pypi/Jinja2/2.7.3) | [NCL (NCAR Command Language + graphics library) 6.1.2](http://www.ncl.ucar.edu/) |
 
 
-If you have a working install of CISM, and you installed all the recommended
-packages, you'll likely have everything you need already besides NCL, which you
-must install manually. LIVVkit will automatically install any missing python
-packages in your  `$HOME/.local` directory. Only if you encounter problems do
-you need to install the python packages manually. 
+If you have a working install of CISM, you'll likely have everything you need
+already besides NCL, which you must install manually. LIVVkit will automatically
+install any missing python packages in your  `$HOME/.local` directory. Only if
+you encounter problems do you need to install the python packages manually. 
 
 For more information about installing dependencies check the links for each
 specific package. You may also be able to refer to the installation instructions
