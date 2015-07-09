@@ -15,11 +15,10 @@ computational ice sheet models.  It aims to provide the following capabilities:
 
 Within LIVVkit, these capabilities are broken into four components:
 
-* [Numerics](LIVVkit-numerics)
-* [Validation](LIVVkit-validation)
-* [Verification](LIVVkit-verification)
-* [Performance](LIVVkit-performance)
-
+| Model V&V | Software V&V |
+| --------- | ------------ |
+| [Numerics](LIVVkit-numerics) | [Verification](LIVVkit-verification) |
+| [Validation](LIVVkit-validation) | [Performance](LIVVkit-performance) |
 
 Currently, LIVVkit is being developed and used in conjunction with the Community
 Ice Sheet Model ([CISM](http://oceans11.lanl.gov/cism/documentation.html)), but
