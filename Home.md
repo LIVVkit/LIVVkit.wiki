@@ -50,7 +50,7 @@ If you have a working install of CISM, you'll likely already have everything you
 besides [NCL](http://www.ncl.ucar.edu/), which you must install manually. LIVVkit will automatically
 install any missing python packages in your  `$HOME/.local` directory.
 
-For more information about installing any of these dependencies check the links for each
+For more information about installing any of these dependencies, check the links for each
 specific package. You may also be able to refer to the installation instructions
 found in the [CISM](http://oceans11.lanl.gov/cism/documentation.html) manual. 
 
@@ -78,8 +78,8 @@ changes over time
 * [Scientist](Workflow-scientist) -- validation of model results against 
 observational and model generated data
 
-See the [usage](Usage) page for a discussion of LIVVkits options, advanced
-usage, and workflows. 
+Click the above links to see their workflows. The [usage](Usage) page has a
+discussion of LIVVkits options, advanced usage, and workflows. 
 
 ### Development ###
 
