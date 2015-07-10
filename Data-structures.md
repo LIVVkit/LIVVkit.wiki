@@ -6,11 +6,14 @@ denoted by [value1, value2, ..., valueN].
 ## Verification ##
 * bit_for_bit_details:
     * A summary of the bit or bit tests conducted by a test object.
-    * {'Test Case' : 
-        {'NetCDF Filename' : 
-            [Status , {variable : [max err, rmse err]}
-        }
-      }
+
+```python
+{'Test Case' : 
+  {'NetCDF Filename' : 
+      [Status , {variable : [max err, rmse err]}
+  }
+}
+```
 
 * file_test_details
     * A summary of the standard ouptut files parsed by a test object. 
