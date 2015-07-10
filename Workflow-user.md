@@ -40,11 +40,11 @@ git clone https://github.com/ACME-Climate/cism-piscees.git
 git clone https://github.com/ACME-Climate/LIVV.git
 ```
 
-Benchmark datasets can be found at <http://oceans11.lanl.gov/cism/livv/>. Here, you
-will find files named `reg_bench.PLATFORM.CISM-VERSION.tar.gz` that contain
-benchmark datasets.
-You can use any of these benchmark datasets, but you should use the one
-that *best matches your version of CISM and the platform you are working on.*
+Benchmark datasets can be found at <http://oceans11.lanl.gov/cism/livv/>. Here,
+you will find files named `reg_bench.PLATFORM.CISM-VERSION.tar.gz` that contain
+benchmark datasets.  You can use any of these benchmark datasets, but you
+should use the one that *best matches your version of CISM and the platform you
+are working on.*
 
 Download the benchmark dataset and extract it in `$BASE`. You will then have a
 new directory called `$BASE/reg_bench.PLATFORM.CISM-VERSION/`. 
@@ -59,14 +59,14 @@ ls $BASE/LIVV/configurations/
 ```
 
 Which will display a list of `PLATFORM-COMPILER` configuration files. If a
-configuration file exists for your platform-compiler, the benchmark dataset exists and that
-file will contain its location. This file will be directly loaded into LIVVkit,
-and you need not open it to find the location. 
+configuration file exists for your platform-compiler, the benchmark dataset
+exists and that file will contain its location. This file will be directly
+loaded into LIVVkit, and you need not open it to find the location. 
 
-If a configuration is missing for
-your compiler, you can use one of the alternate compiler files. If a configuration file is missing for your
-platform, you will have to download the dataset that best matches your platform
-from the location mentioned above. In both of these cases, you should not expect
+If a configuration is missing for your compiler, you can use one of the
+alternate compiler files. If a configuration file is missing for your platform,
+you will have to download the dataset that best matches your platform from the
+location mentioned above. In both of these cases, you should not expect
 bit-for-bit results, but you can still use the cross platform/compiler
 comparison to get an idea of the relative level of errors. 
 
@@ -115,8 +115,9 @@ source setup_titan.bash
     -o $BASE/reg_test
 ```
 
-Once BATs successfully runs, it will generate a `$BASE/reg_test` directory, which will contain a `bash` script
-to submit all the test runs. Submit the runs. 
+Once BATs successfully runs, it will generate a `$BASE/reg_test` directory,
+which will contain a `bash` script to submit all the test runs. Submit the
+runs. 
 
 ```sh
 cd $BASE/reg_test/titan-gnu/
@@ -133,9 +134,9 @@ To see if you still have active running jobs, you can use the command
 showq -u USER
 ```
 
-which will show your current jobs, where `USER` is your user name on titan (or hopper at
-NERSC).  For more information on using a job submission queue, see the users
-guide for your platform ([titans users guide][titans users guide] and 
+which will show your current jobs, where `USER` is your user name on titan (or
+hopper at NERSC).  For more information on using a job submission queue, see
+the users guide for your platform ([titans users guide][titans users guide] and
 [hoppers users guide][hoppers users guide]).
 
 
@@ -168,7 +169,8 @@ modules that works with LIVVkit. You may need to adjust as these type of
 platforms change frequently. (There is also a `setup_hopper.bash`). This line
 can be omitted in the case of linux or mac platforms.
 
-Once LIVVkit completes, you can look at the analysis in your preferred internet browser. 
+Once LIVVkit completes, you can look at the analysis in your preferred internet
+browser. 
 
 ```sh
 firefox www/index.html

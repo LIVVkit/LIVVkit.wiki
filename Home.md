@@ -5,11 +5,11 @@
 LIVVkit (Land Ice Verification & Validation) is a python based [V&V](VV) toolkit for
 computational ice sheet models.  It aims to provide the following capabilities:
 
-**[Model V&V](VV)**
+**[Model V&V](VV#model-vv)**
 * Numerical verification
 * Physical validation
 
-**[Software V&V](VV)**
+**[Software V&V](VV#software-vv)**
 * Code verification
 * Performance validation
 
