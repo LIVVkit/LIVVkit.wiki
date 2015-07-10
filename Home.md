@@ -33,9 +33,14 @@ Get a copy of LIVVkit by cloning this repo:
 git clone https://github.com/LIVVkit/LIVVkit.git
 ```
 
-LIVVkit is a [Python 2.7](https://www.python.org/) package that has some python
-package dependencies and some external package dependencies. The required
-packages to use LIVVkit are:
+LIVVkit was designed to be used with [Python 2.7](https://www.python.org/). If
+you are using any other version of Python by default, use the command for
+Python 2.7 in place of any calls to `python` in this document (or any other
+LIVVkit Documentation).  If you are not sure what version of Python you are
+running try running `python --version` from a terminal.
+
+LIVVkit has some python package dependencies and some external package
+dependencies. The required packages to use LIVVkit are:
 
 
 | Python Packages | External Packages |
@@ -53,6 +58,9 @@ install any missing python packages in your  `$HOME/.local` directory.
 For more information about installing any of these dependencies, check the links for each
 specific package. You may also be able to refer to the installation instructions
 found in the [CISM](http://oceans11.lanl.gov/cism/documentation.html) manual. 
+
+If you are having any troubles with dependencies, open an issue on the 
+[issue tracker](https://github.com/LIVVkit/LIVVkit/issues)!
 
 ### [Usage](Usage) ###
 
