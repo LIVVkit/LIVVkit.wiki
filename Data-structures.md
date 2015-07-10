@@ -61,9 +61,3 @@ denoted by [value1, value2, ..., valueN].
           {variable : [mean, max, min]} 
         }
       }
-
-## Utilities ##
-todo
-
-## Web generation ##
-todo
