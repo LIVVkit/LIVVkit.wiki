@@ -57,7 +57,9 @@ denoted by [value1, value2, ..., valueN].
 * model_timing_data / bench_timing_data
     * A summary of the timing files parsed.
     * {'Test Case' : 
-        {'Processor Count' : [mean, max, min]}
+        {'Processor Count' : 
+          {variable : [mean, max, min]} 
+        }
       }
 
 ## Utilities ##
