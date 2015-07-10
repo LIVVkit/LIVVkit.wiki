@@ -13,12 +13,12 @@ physical world.  V&V of a numerical model consists of:
 * **Numerical verification** -- the process of comparing the *approximate
 numerical* prediction against an *analytical* prediction, or in the case of a
 sufficiently complex problem, against highly accurate *community benchmark*
-solutions. This is inherently a **math** problem [1,2](VV#References) that is
+solutions. This is inherently a **math** problem [1,2](VV#references) that is
 represented by the question, "Are we solving the equations correctly?"
 
 * **Physical validation** -- the process of comparing the *numerical*
 predictions against *natural* phenomena. This is inherently a **physics**
-problem [1,2](VV#References) that is represented by the question, "Are we using
+problem [1,2](VV#references) that is represented by the question, "Are we using
 the right physics?"
 
 #### Software V&V ####
@@ -29,12 +29,12 @@ consists of:
 
 * **Code verification** -- the process of determining the software's
 implementation, and it's associated data, accurately represent the developers'
-specifications. This is inherently an **engineering** problem [2](VV#References)
+specifications. This is inherently an **engineering** problem [2](VV#references)
 that is represented by the question, "did we build what *we* wanted?"
 
 * **Performance validation** -- the process of determining how *well* the
 software is able to be used for its intended task. This is inherently an
-**design** problem [2](VV#References) that is represented by the question, "did
+**design** problem [2](VV#references) that is represented by the question, "did
 we build what the *users* wanted?"
 
 #### Scientific model V&V ####
