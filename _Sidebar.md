@@ -2,7 +2,7 @@
 
 [Wiki Home](https://github.com/LIVVkit/LIVVkit/wiki) <br>
 [Usage](Usage) <br>
-[LIVVkit example output](http://acme-climate.github.io/LIVVkit/) <br>
+[LIVVkit example output](http://livvkit.github.io/LIVVkit/) <br>
 [Current nightly regressions](http://blizzard.ornl.gov/) <br>
 **[Contribute](Contribute)** <br>
 [Contact us](Contact-us)
