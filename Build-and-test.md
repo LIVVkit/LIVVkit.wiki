@@ -1,13 +1,13 @@
 ### CISM's Build and Test structure (BATS) ###
 
-#### WARNING ####
+**WARNING**
 
 BATs has not been released into the public version of CISM yet. It will be
 available soon. 
 
-#### END WARNING ####
+**END WARNING**
 
-The build and test structure (BATS) is primarily intended to allow users and
+The build and test structure (BATS) is intended to allow users and
 developers of [CISM](http://oceans11.lanl.gov/cism/documentation.html) to
 quickly generate a set of regression tests for use with the Land Ice Validation
 and Verification toolkit (LIVVkit). 
@@ -33,7 +33,7 @@ you'll likely already have everything you need. If you haven't previously built
 CISM on your machine, we suggest following the installation instructions as they
 are laid out in the users manual first.
 
-(Note: on some High Performance Computing (HPC) platforms, a
+(Note: on some High Performance Computing platforms, a
 `setup_PLATFORM.bash` script has been provided which will attempt to load the
 needed modules.)
 
@@ -42,7 +42,7 @@ If you are having any troubles with dependencies, open an issue on the
 
 #### Usage ####
 
-BATS is located within CISM source code. IF the location of your CISM source
+BATS is located within CISM source code. If the location of your CISM source
 code is stored in the environment variable `CISM`, you can go to the BATS
 location by:
 
@@ -64,11 +64,9 @@ or
 python build_and_test.py -h
 ```
 
-Each LIVVkit workflow, listed on the [LIVVkit usage](Usage) pages, shows how
+Each LIVVkit workflow, listed on the [LIVVkit usage](Usage) page, shows how
 BATS is used to generate data for LIVVkit, and the commands used. We suggest
-looking at the workflows for how to use BATS. Below, we discuss how BATS works
-in general, then provide links to pages that discuss its command-line options in
-detail, and some of the supporting scripts within CISM. 
+looking at the workflows first to get a general idea of how BATS will be used.  
 
 #### How BATS works ####
 
@@ -129,7 +127,6 @@ reg_test
     └── higher-order
     ├── dome
     │   ├── dome.RESO.pPRC.*
-    │   ├── dome.RESO.pPRC.*
     ├── ismip-hom
     │   ├── ismip-hom-a.RESO.pPRC.*
     │   ├── ismip-hom-c.RESO.pPRC.*
@@ -144,11 +141,16 @@ reg_test
 where `RESO` is a four-digit number indicating the model resolution (units are
 test specific), and `pPRC` is an optional three-digit number, prefixed by a `p`,
 indicating the number of processors used to run the model. This 
-`reg_test/titan-gnu/` directory will be formatted to use directly with LIVVkit. 
+`reg_test/titan-gnu/` directory is formatted to be used with LIVVkit directly. 
 
-#### Further reading ####
+BATS is designed to be flexible and work with any LIVVkit usage scenario. In
+order to do that, BATS provides a number of options to configure which system
+you are using, when/where/how CISM is built, the destination of the output
+directory, and which tests are run. For more information on these topics, see:
 
-* Detailed discussion of [BATS options]
-* [Out-of-source builds]
-* [The reg_test directory] structure
+
+* Detailed discussion of [BATS options](BATS-options)
+* [Out-of-source builds](CISM-out-of-source-builds)
+* [The reg_test directory](BATS-reg-test) structure
+* [LIVVkit usage](Usage)
 

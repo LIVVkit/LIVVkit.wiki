@@ -9,5 +9,5 @@
 
 ### CISM ###
 [CISM Documentation](http://oceans11.lanl.gov/cism/) <br>
-[Build and Test (BATs)](Build-and-test) <br>
+[Build and Test (BATS)](Build-and-test) <br>
 

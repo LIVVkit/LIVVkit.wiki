@@ -29,23 +29,23 @@ Note, LIVVkit is currently being developed and used in conjunction with the
 Community Ice Sheet Model
 ([CISM](http://oceans11.lanl.gov/cism/documentation.html)), and these
 instruction are described for use with CISM. CISM includes a [Build and Test
-structure (BATs)](Build-and-test) which is capable of building CISM and then
+structure (BATS)](Build-and-test) which is capable of building CISM and then
 using that build to generate a dataset for use with
 LIVVkit. LIVVkit can be easily extended to other ice sheet models by creating a
-BATs for it -- LIVVkit itself is model agnostic and only analyzes the output
-data. Follow the link above for a detailed description of BATs.
+BATS for it -- LIVVkit itself is model agnostic and only analyzes the output
+data. Follow the link above for a detailed description of BATS.
 
-BATs is a relatively new feature and will only exist within recent commits. We
+BATS is a relatively new feature and will only exist within recent commits. We
 will first present a safe workflow, which does not assume that
-BATs exists in either `$ID_BENCH` or `$ID_TEST`.
+BATS exists in either `$ID_BENCH` or `$ID_TEST`.
 After the presentation of the safe workflow, we will briefly present the quick
-workflow, where BATs exists in both `$ID_BENCH` and `$ID_TEST`.
+workflow, where BATS exists in both `$ID_BENCH` and `$ID_TEST`.
 
 #### The safe workflow ####
 
 First, starting in a directory called `$BASE`, clone three versions of
 CISM, one will contain `$ID_BENCH`, the second will contain `$ID_TEST` and the
-third will contain BATs. Then, checkout the needed commits. 
+third will contain BATS. Then, checkout the needed commits. 
 
 ```sh
 git clone https://github.com/ACME-Climate/cism-piscees.git $BASE/cism-bench
@@ -70,7 +70,7 @@ Now, you can start building CISM and generating your data.
 Go to the benchmark version of CISM, and build CISM as you normally would for
 your platform (`PLATFORM`) with your compiler of choice (`COMPILER`). We use
 `PLATFORM=titan` and `COMPILER=gnu` for this example. See the
-[BATs](build-and-test) documentation for supported platform and compiler
+[BATS](build-and-test) documentation for supported platform and compiler
 combinations.
 
 ```sh
@@ -91,7 +91,7 @@ Now you can generate the data.
 
 ##### 2. Generating the benchmark and test data #####
 
-Go to the BATs version of CISM, and generate the benchmark data. 
+Go to the BATS version of CISM, and generate the benchmark data. 
 
 ```sh
 cd $BASE/cism-bats/tests/regression
@@ -199,12 +199,12 @@ firefox www_${ID_BENCH}-${ID_TEST}/index.html
 
 The can be repeated for any `PLATFORM-COMPILER` combinations that exist within
 the `reg_*` directories. In fact, both the `-b` and `-t` options can be pointed to any
-BATs data directory -- you can even do cross `PLATFORM` and/or `COMPILER`
+BATS data directory -- you can even do cross `PLATFORM` and/or `COMPILER`
 comparisons, or compare a directory to itself. In the former case, bit-for-bit
 failures should be *expected*, but the size of the differences and the
 performance differences my be informative.
 
-Note, this workflow can be simplified if BATs exists within the benchmark, and test commit ids,
+Note, this workflow can be simplified if BATS exists within the benchmark, and test commit ids,
 as shown below.
 
 #### The quick workflow ####

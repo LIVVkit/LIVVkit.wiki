@@ -1,13 +1,13 @@
 ### Users workflow ###
 
-#### WARNING: ####
+**WARNING:**
 
-This workflow is underdevelopment! BATs (discussed below) has not been released
+This workflow is underdevelopment! BATS (discussed below) has not been released
 into CISM yet, and no current benchmark datasets are available.
 
 This workflow should be available soon.
 
-#### END WARNING ####
+**END WARNING**
 
 Using this workflow will allow you to perform a software [code
 verification](VV-code-verification) of a model installation.
@@ -24,11 +24,11 @@ Note, LIVVkit is currently being developed and used in conjunction with the
 Community Ice Sheet Model
 ([CISM](http://oceans11.lanl.gov/cism/documentation.html)), and these
 instruction are described for use with CISM. CISM includes a [Build and Test
-structure (BATs)](Build-and-test) which is capable of building CISM and then
+structure (BATS)](Build-and-test) which is capable of building CISM and then
 using that build to generate a dataset for use with
 LIVVkit. LIVVkit can be easily extended to other ice sheet models by creating a
-BATs for it -- LIVVkit itself is model agnostic and only analyzes the output
-data. Follow the link above for a detailed description of BATs.
+BATS for it -- LIVVkit itself is model agnostic and only analyzes the output
+data. Follow the link above for a detailed description of BATS.
 
 #### 1. Getting the needed benchmark dataset ####
 
@@ -74,11 +74,11 @@ Now, you can start building CISM and generating your test dataset.
 
 ##### 2. Build the latest version of CISM and generate the test dataset #####
 
-Go to BATs in your clone of CISM, and use BATs to build and generate test
+Go to BATS in your clone of CISM, and use BATS to build and generate test
 dataset
 for your platform (`PLATFORM`) and compiler of choice (`COMPILER`). We will use
 `PLATFORM=titan` and `COMPILER=gnu` for this example. See the
-[BATs](build-and-test) documentation for supported platform and compiler
+[BATS](build-and-test) documentation for supported platform and compiler
 combinations.
 
 ```sh
@@ -94,14 +94,14 @@ ERROR: cannot find your cmake file:...
 ```
 
 This means that your chosen platform and compiler combination doesn't currently
-support out-of-source builds. BATs looks for a build script called:
+support out-of-source builds. BATS looks for a build script called:
 
 ```sh
 $BASE/cism-piscees/builds/PLATFORM-COMPILER/PLATFORM-COMPILER-cmake.bash
 ```
 
 which handles the out-of-source building. You will need to build CISM manually,
-and then rerun BATs:
+and then rerun BATS:
 
 ```sh
 cd $BASE/cism-piscees/builds/PLATFORM-COMPILER/
@@ -115,7 +115,7 @@ source setup_titan.bash
     -o $BASE/reg_test
 ```
 
-Once BATs successfully runs, it will generate a `$BASE/reg_test` directory,
+Once BATS successfully runs, it will generate a `$BASE/reg_test` directory,
 which will contain a `bash` script to submit all the test runs. Submit the
 runs. 
 

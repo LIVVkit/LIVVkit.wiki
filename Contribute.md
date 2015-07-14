@@ -14,7 +14,7 @@ communication that can be made publicly, use the issue tracker; for private
 communication, see the [contact us](Contact-us) page. 
 
 Other ice sheet model (ISM) users, if you'd like to have your ISM supported,
-have a look at the [BATs](build-and-test) documentation for an idea of how to
+have a look at the [BATS](build-and-test) documentation for an idea of how to
 generate LIVVkit datasets. Open an issue and we'll help where we can.
 
 [LIVVkit Usage](Usage)
