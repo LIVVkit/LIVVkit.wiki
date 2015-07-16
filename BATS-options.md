@@ -49,7 +49,7 @@ and their defaults, are:
 
   --sleep SLEEP         Number of seconds to sleep between checks on running
                         tests. Only used on personal machines, when HPC systems 
-                        are detected,it does not run the tests and just creates 
+                        are detected, BATS does not run the tests and just creates 
                         the batch jobs.
                         (default: 30)
 ```

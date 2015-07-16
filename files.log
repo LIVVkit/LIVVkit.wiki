@@ -1,11 +1,15 @@
     Home.md
+    _Sidebar.md
+    _Footer.md
 
-Contribute.md
+
+    Contribute.md
     ---- Contributing ----
     Data-structures.md
-Github-workflow.md
-Code-guidelines.md
-Development-roadmap.md
+        ARB -- Github-workflow.md
+        ARB -- Code-guidelines.md
+        ARB -- Development-roadmap.md
+
 
     VV.md
     ---- Model V&V ---- 
@@ -15,11 +19,12 @@ Development-roadmap.md
     VV-code-verification.md
     VV-performance-validation.md
 
+
     ---- Model components ----
-LIVVkit-verification.md
-LIVVkit-performance.md
-LIVVkit-numerics.md
-LIVVkit-validation.md
+       ARB -- LIVVkit-verification.md
+       ARB -- LIVVkit-performance.md
+       ARB -- LIVVkit-numerics.md
+       ARB -- LIVVkit-validation.md
 
 
     ---- Usage ----
@@ -28,15 +33,12 @@ Usage.md
     Workflow-developer.md
     Workflow-scientist.md
 
+
     ---- CISM ----
     Build-and-test.md
     BATS-options.md
     BATS-reg-test.md
     CISM-out-of-source-builds.md
-
-
-    _Sidebar.md
-    _Footer.md
 
 
 ─── imgs
