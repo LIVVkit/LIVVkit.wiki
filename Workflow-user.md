@@ -23,7 +23,7 @@ There are 3 steps to the development workflow:
 Note, LIVVkit is currently being developed and used in conjunction with the
 Community Ice Sheet Model
 ([CISM](http://oceans11.lanl.gov/cism/documentation.html)), and these
-instruction are described for use with CISM. CISM includes a [Build and Test
+instruction are described for use with CISM. CISM includes a [build and test
 structure (BATS)](Build-and-test) which is capable of building CISM and then
 using that build to generate a dataset for use with
 LIVVkit. LIVVkit can be easily extended to other ice sheet models by creating a

@@ -1,4 +1,4 @@
-### CISM's Build and Test structure (BATS) ###
+### CISM's build and test structure (BATS) ###
 
 **WARNING**
 

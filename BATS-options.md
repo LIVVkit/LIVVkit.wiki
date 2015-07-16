@@ -1,4 +1,4 @@
-The Build and Test structure (BATS) is controlled through command line options
+The build and test structure (BATS) is controlled through command line options
 to the `build_and_test.py` script. All of `./build_and_test.py`'s options are
 *optional* and have default values. The full set of options that may be passed,
 and their defaults, are:
