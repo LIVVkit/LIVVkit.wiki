@@ -1,4 +1,4 @@
-## Code Guidelines ##
+## Code guidelines ##
 
 ### Conventions ###
 A sample code snippet below highlights most of our coding conventions.  For conventions not covered in the snippet follow [PEP guidelines](https://www.python.org/dev/peps/).
