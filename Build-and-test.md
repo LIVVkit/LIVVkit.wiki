@@ -106,9 +106,9 @@ source setup_titan.bash
 ./build_and_test.py -p titan -c gnu -o ./build
 ```
 
-will result in BATS generating all the CMake build file into `build`, and building
-CISM into the directory `build/cism_driver/`. BATS will then run a set of CISM's
-higher-order tests:
+will result in BATS generating all the CMake build file into `build`, and
+building CISM into the directory `build/cism_driver/`. BATS will then run a set
+of CISM's higher-order tests:
 
 * Dome (at a variety of resolutions and processor counts)
 * Circular Shelf
@@ -118,24 +118,24 @@ higher-order tests:
 * Stream
 
 All of the files associated with each test will be output to a directory called
-`reg_test/titan-gnu/` which has a directory structure that mirrors CISM's test directory
-structure: 
+`reg_test/titan-gnu/` which has a directory structure that mirrors CISM's test
+directory structure: 
 
 ```sh
 reg_test
 └── titan-gnu
     └── higher-order
-    ├── dome
-    │   ├── dome.RESO.pPRC.*
-    ├── ismip-hom
-    │   ├── ismip-hom-a.RESO.pPRC.*
-    │   ├── ismip-hom-c.RESO.pPRC.*
-    │   ├── ismip-hom-f.0100.pPRC.*
-    ├── shelf
-    │   ├── shelf-circular.RESO.pPRC.*
-    │   ├── shelf-confined.RESO.pPRC.*
-    └── stream
-        └── stream.RESO.pPRC.*
+        ├── dome
+        │   └── dome.RESO.pPRC.*
+        ├── ismip-hom
+        │   ├── ismip-hom-a.RESO.pPRC.*
+        │   ├── ismip-hom-c.RESO.pPRC.*
+        │   └── ismip-hom-f.0100.pPRC.*
+        ├── shelf
+        │   ├── shelf-circular.RESO.pPRC.*
+        │   └── shelf-confined.RESO.pPRC.*
+        └── stream
+            └── stream.RESO.pPRC.*
 ```
 
 where `RESO` is a four-digit number indicating the model resolution (units are
