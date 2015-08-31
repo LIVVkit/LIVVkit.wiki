@@ -1,12 +1,5 @@
 ### CISM's build and test structure (BATS) ###
 
-**WARNING**
-
-BATs has not been released into the public version of CISM yet. It will be
-available soon. 
-
-**END WARNING**
-
 The build and test structure (BATS) is intended to allow users and
 developers of [CISM](http://oceans11.lanl.gov/cism/documentation.html) to
 quickly generate a set of regression tests for use with the Land Ice Validation

@@ -1,14 +1,5 @@
 ### Users workflow ###
 
-**WARNING:**
-
-This workflow is underdevelopment! BATS (discussed below) has not been released
-into CISM yet, and no current benchmark datasets are available.
-
-This workflow should be available soon.
-
-**END WARNING**
-
 Using this workflow will allow you to perform a software [code
 verification](VV-code-verification) of a model installation.
 Typically, this workflow will be used to build the latest model release, and
